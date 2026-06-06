@@ -1,1 +1,62 @@
-
+[
+  {
+    "id": 1,
+    "name": "HydroMax Steel Bottle",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Blue",
+    "waterType": "Hot & Cold",
+    "lifeSpan": "8 years",
+    "img": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+    "price": 15.99,
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "AquaPure Bottle",
+    "capacity": "1L",
+    "material": "Plastic",
+    "color": "Green",
+    "waterType": "Cold",
+    "lifeSpan": "2 years",
+    "img": "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=500",
+    "price": 8.50,
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Bottle",
+    "capacity": "500ml",
+    "material": "Glass",
+    "color": "Transparent",
+    "waterType": "Cold",
+    "lifeSpan": "3 years",
+    "img": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500",
+    "price": 12.75,
+    "inStock": false
+  },
+  {
+    "id": 4,
+    "name": "TravelMate Bottle",
+    "capacity": "900ml",
+    "material": "Aluminum",
+    "color": "Black",
+    "waterType": "Hot & Cold",
+    "lifeSpan": "5 years",
+    "img": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc?w=500",
+    "price": 18.20,
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "CoolFlow Bottle",
+    "capacity": "650ml",
+    "material": "BPA-Free Plastic",
+    "color": "Red",
+    "waterType": "Cold",
+    "lifeSpan": "2.5 years",
+    "img": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    "price": 10.99,
+    "inStock": true
+  }
+]
